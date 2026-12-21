@@ -2,6 +2,8 @@
 
 **A data analytics project combining civil engineering domain knowledge with Python, data visualization, and data quality checks.**
 
+🌐 **[Open the live Streamlit dashboard](https://construction-cost-intelligence-pt-romeubsj.streamlit.app/)**
+
 This project explores how the cost of building new homes in Portugal has changed over time, comparing the overall construction cost index with its two main components: materials and labour.
 
 ## Business questions
